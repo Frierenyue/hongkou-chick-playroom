@@ -16,6 +16,9 @@
 .work-card[data-project="pomodoro"] :is(.card-top>span:first-child,.card-tag,.card-english,.card-arrow){color:#43564d}
 .work-card[data-project="pomodoro"] h2{font-weight:500;letter-spacing:0}
 .work-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;z-index:-2;pointer-events:none}
+.work-card[data-project="woshangquan"]::after{display:none}
+.work-card[data-project="woshangquan"] :is(.card-top,.card-caption){display:none}
+.work-card[data-project="woshangquan"] img{object-position:center}
 .card-top{position:absolute;top:16px;left:18px;right:18px;display:flex;justify-content:space-between;gap:12px;font:500 12px/1.4 var(--type-display)}
 .card-top>span:first-child{color:#f4f7ed;border-bottom:3px solid var(--card-color);padding-bottom:4px;white-space:nowrap}
 .card-tag{max-width:120px;text-align:right;color:#d7ddd2;font:400 12px/1.5 var(--type-ui)}
@@ -44,3 +47,5 @@
 @media(max-width:700px){.topbar nav{gap:8px}.topbar .works-button{font-size:12px;padding:10px}.topbar .sound{display:none}.fan-area{--card-width:206px;--card-height:282px;top:10%}.fan{height:385px}.fan-track{padding-top:40px;padding-bottom:105px}.work-card{padding:14px;border-radius:9px}.work-card h2{font-size:18px}.card-caption{left:14px;right:14px;bottom:20px}.card-english{font-size:12px;letter-spacing:.025em}.card-tag{font-size:12px;max-width:105px}.card-top{font-size:12px;top:14px;left:14px;right:14px}.fan-controls{top:334px;gap:7px;padding:3px 7px}.fan-controls button{height:37px}.fan-controls .fan-close{font-size:13px;padding-left:12px}.fan-position{font-size:12px;min-width:48px}.home.opened .cube-button{top:60%;width:150px;height:150px}.home.opened .game-caption{font-size:22px}}
 @media(max-width:700px) and (max-height:750px){.fan-area{--card-width:185px;--card-height:247px;top:10%}.fan{height:345px}.fan-track{padding-top:32px}.fan-controls{top:293px}.work-card h2{font-size:16px}.card-english{font-size:12px}.card-tag{font-size:12px}.card-caption{bottom:18px}.home.opened .cube-button{top:61%;width:92px;height:92px}.game-caption,.home.opened .game-caption{bottom:134px;font-size:20px}.player-base{bottom:70px;width:30px;height:18px}.player{width:34px;height:34px;bottom:calc(100% - 11px)}.home-footer{bottom:16px}.instructions{font-size:11px;max-width:190px}}
 @media(prefers-reduced-motion:reduce){.fan-area,.work-card{transition:none}}
+.work-card:is([data-project="proofeed"],[data-project="industrial-quote"],[data-project="permission-rag"],[data-project="meeting-correction"]) .card-top{color:white;text-shadow:0 1px 5px #10152899}
+.work-card:is([data-project="proofeed"],[data-project="industrial-quote"],[data-project="permission-rag"],[data-project="meeting-correction"]) .card-tag{color:white}

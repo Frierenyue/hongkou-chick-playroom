@@ -26,3 +26,7 @@
 @media(prefers-reduced-motion:reduce){.room-stage,.room-picture,.contact-sheet,.monitor-info{transition:none}.project-view,.lightbox,.project-view.closing,.lightbox.closing{animation:none!important}}
 .project-view.expanded:not(.closing),.lightbox.expanded:not(.closing){animation:none;clip-path:none}
 .film-image>.chapter-preview{position:relative;padding:10%;background:linear-gradient(130deg,#1c352b,#131917 64%)}
+
+.portfolio-embedded.dark .topbar .works-button{background:transparent;border-color:#ffffff30;color:#d7dccd;box-shadow:none}.portfolio-embedded.dark .topbar .works-button:hover{background:#ffffff0a;border-color:#a5bc77;color:var(--lime)}
+
+.lightbox-footer .gallery-original{display:inline-block;margin-top:9px;font-size:12px;color:var(--lime);text-underline-offset:3px}
