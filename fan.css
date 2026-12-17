@@ -49,3 +49,19 @@
 @media(prefers-reduced-motion:reduce){.fan-area,.work-card{transition:none}}
 .work-card:is([data-project="proofeed"],[data-project="industrial-quote"],[data-project="permission-rag"],[data-project="meeting-correction"]) .card-top{color:white;text-shadow:0 1px 5px #10152899}
 .work-card:is([data-project="proofeed"],[data-project="industrial-quote"],[data-project="permission-rag"],[data-project="meeting-correction"]) .card-tag{color:white}
+/* The illustrated edition keeps lettering in the lower margin of each print. */
+.work-card[data-project="proofeed"]{--print:#271538;--paper-tint:#ffd2ee}
+.work-card[data-project="industrial-quote"]{--print:#101e39;--paper-tint:#b1e3ff}
+.work-card[data-project="permission-rag"]{--print:#052e2c;--paper-tint:#ffdf8a}
+.work-card[data-project="meeting-correction"]{--print:#42152a;--paper-tint:#ffcc94}
+.work-card[data-project="hongkou-creator"]{--print:#043638;--paper-tint:#ffe38d}
+.work-card:is([data-project="proofeed"],[data-project="industrial-quote"],[data-project="permission-rag"],[data-project="meeting-correction"],[data-project="hongkou-creator"]){
+ background:var(--print);border-color:#16292e25;--card-color:var(--paper-tint)!important;
+ &::after{background:linear-gradient(180deg,#0b0b20ad,transparent 22%,transparent 58%,color-mix(in srgb,var(--print) 86%,transparent) 81%,var(--print))}
+ & .card-top{top:13px;text-shadow:0 1px 4px #0009}
+ & .card-tag{color:white;font-weight:500}
+ & .card-caption{bottom:17px}
+ & h2{font-size:21px;font-weight:700;margin-bottom:2px;letter-spacing:.01em;text-shadow:0 1px 6px #0006}
+ & .card-english{font:600 11px/1.5 var(--type-display);letter-spacing:.1em}
+ & .card-arrow{bottom:16px}
+}
